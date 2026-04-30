@@ -13,24 +13,25 @@
     font-family: poppins, sans-serif;
 }
 
-body{
+body {
     display: flex;
     justify-content: center;
-    align-items: center;   
+    align-items: center;
     min-height: 100vh;
-    background: linear-gradient(90deg,#d6ebe3,#d6ebe3);
+    background: linear-gradient(90deg, #d6ebe3, #d6ebe3);
 }
 
-.container{
+.container {
     position: relative;
     width: 850px;
     height: 550px;
     background: #fff;
-    border-radius: 30px;    
+    border-radius: 30px;
     box-shadow: 0 0 30px rgba(0, 0, 0, .2);
+    /* overflow: hidden; */
 }
 
-.form-box{
+.form-box {
     position: absolute;
     right: 0;
     height: 100%;
@@ -41,29 +42,30 @@ body{
     display: flex;
     color: #333;
     text-align: left;
+    z-index: 1;
 }
 
-.form-box.register{
-  visibility: hidden;
+.form-box.register {
+    visibility: hidden;
 }
 
-.form{
+.form {
     width: 100%;
 }
 
-.container h2{
+.container h2 {
     font-size: 1.8em;
     font-weight: 600;
-    margin:-10px 0;
+    margin: -10px 0;
 }
 
-.input-group{
-  position: relative;
-  margin: 30px 0;
+.input-group {
+    position: relative;
+    margin: 30px 0;
 
 }
 
-.input-group input{
+.input-group input {
     width: 100%;
     padding: 12px 30px 12px 20px;
     font-size: 1em;
@@ -73,36 +75,36 @@ body{
     font-size: 16px;
     color: #333;
     font-weight: 500;
-   box-shadow: 0 0 10px rgba(0, 0, 0, .1);
-   background: #dbdbdb;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    background: #dbdbdb;
 }
 
-.input-group input::placeholder{
+.input-group input::placeholder {
     color: #333;
     font-weight: 300;
-   
+
 }
 
-.input-group i{
+.input-group i {
     position: absolute;
     top: 60%;
     right: 20px;
     transform: translateY(-40%);
     font-size: 18px;
-    color:#000;
+    color: #000;
 }
 
-.forgot-link{
+.forgot-link {
     margin: -15px 0 15px;
 }
 
-.forgot-link a{
+.forgot-link a {
     color: #333;
     font-size: 14px;
     font-weight: 500;
 }
 
-.btn{
+.btn {
     width: 100%;
     padding: 13px;
     font-size: 1em;
@@ -116,18 +118,19 @@ body{
     background: #067071;
 }
 
-.index{
+.index {
     font-size: 14px;
     margin: 15px 0;
     text-align: center;
 }
 
-.social-icons{
+.social-icons {
     display: flex;
     justify-content: center;
     align-items: center;
 }
-.social-icons a{
+
+.social-icons a {
     display: inline-flex;
     padding: 10px;
     border: 2px solid #ccc;
@@ -135,4 +138,52 @@ body{
     font-size: 20px;
     color: #333;
     margin: 0 8px;
+}
+
+.toggle-box {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.toggle-box::before {
+    content: '';
+    position: absolute;
+    width: 300%;
+    height: 100%;
+    background: #1d7b7a;
+      z-index: 2;
+      border-radius: 150px;
+      left: -250%;
+}
+
+
+
+.toggle-panel {
+    background: seagreen;
+    color: #fff;
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  z-index: 2;
+}
+
+.toggle-box p {
+    margin-bottom: 20px;
+}
+
+.toggle-panel .btn {
+    background: transparent;
+    width: 200px;
+    height: 50px;
+    border-radius: 24px;
+    border: 2px solid white;
+    box-shadow: none;
+    display: inline-block;
+    align-items: center;
+
 }
